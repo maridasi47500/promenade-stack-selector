@@ -1,7 +1,7 @@
 # promenade-stack-selector
 promenade stack selector
 🌇 Promenade Stack Selector
-
+- tu choisis un stack pour faire le sport/projet ensemble
 Un projet interactif pour choisir ta propre stack technologique et vivre
 une session “dusk till dawn” dans un environnement urbain ou naturel.
 Chaque promenade devient une expérience unique, technique et sensible.
